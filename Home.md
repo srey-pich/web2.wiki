@@ -1,0 +1,1 @@
+Welcome to the web2 wiki!!![](https://img.freepik.com/free-vector/flat-design-linkedin-mockup_23-2149206474.jpg?w=740&t=st=1677127111~exp=1677127711~hmac=721cb8fcc33f59382e9d030c95ba7bdc4b6df4c3ab2e40ed907b4d0f524be59a)
